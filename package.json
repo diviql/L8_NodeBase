@@ -1,0 +1,23 @@
+{
+  "name": "lr8",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon index.js",
+    "start": "dotenv -e .env.development -- nodemon index.js",
+    "build": "dotenv -e .env.production -- node mode.js",
+    "deploy": "dotenv -e .env.domain -- node mode.js",
+    "bcrypt-demo": "node scripts/bcrypt-demo.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.2.4",
+    "dotenv-cli": "^11.0.0",
+    "nodemon": "^3.1.11"
+  }
+}
